@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dee's Builds Studios | Games made in Melbourne</title>
+<meta name="description" content="Dee's Builds Studios is one person in Melbourne making games. Melbourne Mayhem, V Resistance and Wave Twisters.">
+<link rel="canonical" href="https://studios.deesbuilds.com/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1f262d">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dee's Builds Studios">
+<meta property="og:title" content="Dee's Builds Studios">
+<meta property="og:description" content="Games made by one person in Melbourne.">
+<meta property="og:url" content="https://studios.deesbuilds.com/">
+<meta property="og:image" content="https://studios.deesbuilds.com/assets/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A scene from V Resistance, a game in development at Dee's Builds Studios.">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Look E "Dark slate", picked by Dee on 20 Dec 2026. The page before this is in site/retired/studios-index-2026-10-26.html. -->
+<style>
+@font-face{font-family:Lato;font-weight:400;font-display:swap;src:url(assets/fonts/Lato-Regular.ttf) format("truetype")}
+@font-face{font-family:Lato;font-weight:900;font-display:swap;src:url(assets/fonts/Lato-Black.ttf) format("truetype")}
+:root{--slate:#1f262d;--panel:#29323b;--line:#3a4550;--white:#f0f3f5;--dim:#a4b0ba;--gold:#f5c044}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--slate);color:var(--white);font:400 17px/1.6 Lato,"Noto Sans",Arial,sans-serif}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+header{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
+.name{font-weight:900;font-size:1.1rem}
+nav a{margin-left:28px;text-decoration:none;color:var(--dim)}
+nav a:hover{color:var(--white)}
+.lead{margin-top:14px;border-radius:10px;overflow:hidden;background:var(--panel)}
+.lead img{width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;object-position:50% 62%;display:block}
+.bar{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;padding:26px 30px}
+.bar h1{font-weight:900;font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.1;letter-spacing:-.01em}
+.bar p{color:var(--dim);margin-top:6px;max-width:58ch}
+.btn{display:inline-block;background:var(--gold);color:#231a02;font-weight:900;text-decoration:none;padding:14px 24px;border-radius:6px;white-space:nowrap}
+.soon{display:inline-block;border:1px solid var(--line);color:var(--white);font-weight:900;padding:13px 22px;border-radius:6px;white-space:nowrap}
+.more{display:block;text-align:center;margin-top:10px;font-size:.95rem;color:var(--dim)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+.card{background:var(--panel);border-radius:10px;overflow:hidden}
+.card img,.card .ph{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.card .ph{background:#333e49}
+.card .txt{padding:20px 24px 24px}
+.card h2{font-weight:900;font-size:1.45rem}
+.card p{color:var(--dim);margin-top:4px}
+.card .st{font-size:.9rem;margin-top:10px;color:var(--white)}
+.about{margin:72px 0 64px;padding:36px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about h2{font-weight:900;font-size:1.6rem}
+.about p{color:var(--dim);max-width:62ch;margin-top:8px}
+footer{padding:0 0 48px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--dim);font-size:.95rem}
+@media(max-width:800px){
+  .wrap{padding:0 20px}
+  nav a{margin-left:18px}
+  .lead img{aspect-ratio:16/9}
+  .bar,.two{grid-template-columns:1fr}
+  .bar{padding:22px 20px;gap:18px}
+  .more{text-align:left}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="name">Dee's Builds Studios</div>
+    <nav><a href="#games">Games</a><a href="#about">About</a></nav>
+  </header>
+
+  <main>
+    <section class="lead" id="games">
+      <img src="assets/img/melbourne-mayhem.jpg" width="1600" height="900" alt="A red car crossing the West Gate Bridge in Melbourne Mayhem">
+      <div class="bar">
+        <div>
+          <h1>Melbourne Mayhem</h1>
+          <p>Race from Flinders Street, get away from the police, then swap sides and chase whoever won.</p>
+        </div>
+        <!-- On release day, swap the line below for:
+             <div><a class="btn" href="ITCH-PAGE-ADDRESS">Download the demo</a><a class="more" href="TRAILER-ADDRESS">Watch the trailer</a></div> -->
+        <div><span class="soon">Demo coming soon</span></div>
+      </div>
+    </section>
+
+    <section class="two" aria-label="More games">
+      <article class="card">
+        <img src="assets/img/v-resistance-mission.jpg" alt="A street fight in V Resistance" loading="lazy">
+        <div class="txt"><h2>V Resistance</h2><p>A retro arcade shooter set in Los Angeles, 1984.</p><p class="st">In development</p></div>
+      </article>
+      <article class="card">
+        <div class="ph" aria-hidden="true"></div>
+        <div class="txt"><h2>Wave Twisters</h2><p>A side-scrolling game of DJ Q-Bert's 2001 film.</p><p class="st">In development</p></div>
+      </article>
+    </section>
+
+    <section class="about" id="about">
+      <h2>I'm Dee. I make games in Melbourne.</h2>
+      <p>Dee's Builds Studios is just me. I've been building things on the web since 1999, and these days I build games.</p>
+    </section>
+  </main>
+
+  <footer><span>Dee's Builds Studios, Melbourne</span><span>&copy; 2026</span></footer>
+</div>
+</body>
+</html>

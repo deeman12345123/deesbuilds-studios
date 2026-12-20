@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://studios.deesbuilds.com/sitemap.xml
